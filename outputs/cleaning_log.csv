@@ -1,0 +1,12 @@
+issue,action,reason,rows_affected
+Duplicate IDs,None,Unique customer IDs,0
+Invalid campaign flags,None,All flags binary,0
+Negative spend/counts,None,All nonnegative,0
+Enrollment date format,Parse ISO dates,Required for tenure,2240
+Implausible age,Set age to unknown,Outside assumed adult range 18–100; retain campaign history,3
+Extreme/nonpositive income,Set to missing,Outer IQR fence; extreme values unverified,1
+Missing income,Keep unknown income segment,Avoid invented income or lost campaign observations,24
+Marital label Alone,Map to Single,Synonym or ambiguous label,3
+Marital label Absurd,Map to Unknown,Synonym or ambiguous label,2
+Marital label YOLO,Map to Unknown,Synonym or ambiguous label,2
+Education label 2n Cycle,Map to Second Cycle,Normalize spelling without merging qualifications,203
